@@ -14,3 +14,4 @@ directory:
 config:
   go.mod: Go 模块定义与 mygo v1.0.0-beta.2 依赖声明
   .gitignore: 忽略编译产物、原始音频元数据文件与超限母带视频
+  README.md: 项目简介、九幕时间表与一键渲染/预览指南
