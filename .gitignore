@@ -1,0 +1,12 @@
+.DS_Store
+
+# Compiled binaries (embed local Go build paths)
+bin/
+
+# Raw Seed Audio exports (contain platform AIGC ProduceID metadata)
+audio/raw/
+
+# Master and scratch renders (>100MB GitHub limit); keep web preview tracked
+output/*.mp4
+output/*.mov
+!output/last_layer_of_color_web.mp4
